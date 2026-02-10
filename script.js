@@ -108,6 +108,11 @@ console.log(name);              // last redeclared value will come as output.
 
 // TASK 13: Create a const object. Modify one property value and print the object.
 
+const person = {name: "Saleem", city: "Bapatla", state:"AP"};
+console.log(person);
+person.city="hyderabad";
+console.log(person);            // This will print the updated property value.
+
 
 
 
